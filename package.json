@@ -1,0 +1,15 @@
+{
+  "name": "ip-query-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimalist dark sharp-cornered single-page IP query website powered purely by Cloudflare Worker request.cf data, with automatic curl JSON negotiation.",
+  "scripts": {
+    "test": "node --test test/worker.test.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
